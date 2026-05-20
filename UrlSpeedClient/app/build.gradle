@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.urlspeed.client'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.urlspeed.client'
+        minSdk 23
+        targetSdk 28
+        versionCode 3
+        versionName '1.0.3-bg'
+    }
+}
